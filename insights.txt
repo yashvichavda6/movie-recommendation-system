@@ -1,0 +1,11 @@
+1. Content-based filtering was used to recommend similar movies.
+
+2. Cosine similarity helped identify movies with similar features.
+
+3. Genres, keywords, cast, crew, and overview were used for recommendation.
+
+4. The recommendation system provides personalized movie suggestions based on user input.
+
+5. Streamlit UI improved user interaction and made the project more user-friendly.
+
+6. Movie popularity visualization helped analyze trending movies in the dataset.
